@@ -1,0 +1,97 @@
+.xm-dev__root {
+	/* 主色HSL拆分（自适应高亮用） */
+	--xm-primary-h: 214;
+	--xm-primary-s: 100%;
+	--xm-primary-l: 50%;
+	/* 主色默认值 */
+	--xm-primary-color: hsl(var(--xm-primary-h), var(--xm-primary-s), var(--xm-primary-l));
+
+	/* 主色自适应高亮/深色调 */
+	--xm-primary-light-1: hsl(var(--xm-primary-h), var(--xm-primary-s), calc(var(--xm-primary-l) + 10%));
+	--xm-primary-light-2: hsl(var(--xm-primary-h), var(--xm-primary-s), calc(var(--xm-primary-l) + 20%));
+	--xm-primary-dark-1: hsl(var(--xm-primary-h), var(--xm-primary-s), calc(var(--xm-primary-l) - 10%));
+	--xm-primary-dark-2: hsl(var(--xm-primary-h), var(--xm-primary-s), calc(var(--xm-primary-l) - 20%));
+
+	/* 辅助色 */
+	--xm-success-color: #67c23a;
+	--xm-success-light-1: #7cc852;
+	--xm-danger-color: #f56c6c;
+	--xm-danger-light-1: #f78989;
+	--xm-warning-color: #e6a23c;
+	--xm-warning-light-1: #ebb563;
+	--xm-info-color: #909399;
+	--xm-info-light-1: #a6a9ad;
+}
+
+/* ========== 亮色主题 ========== */
+.xm-dev__root.light {
+	/* 中性色：文字 */
+	--xm-text-color-primary: #303133;
+	--xm-text-color-regular: #606266;
+	--xm-text-color-secondary: #909399;
+	--xm-text-color-placeholder: #c0c4cc;
+
+	/* 中性色：背景 */
+	--xm-bg-color: #ffffff;
+	--xm-bg-color-overlay: #ffffff;
+
+	/* 中性色：边框 */
+	--xm-border-color: #e5e7eb;
+	--xm-border-color-light: #f2f2f2;
+
+	/* 禁用色 */
+	--xm-disabled-color: #c0c4cc;
+	--xm-disabled-bg-color: #f5f7fa;
+}
+
+/* ========== 暗色主题 ========== */
+.xm-dev__root.dark {
+	/* 中性色：文字 */
+	--xm-text-color-primary: #e5eaf3;
+	--xm-text-color-regular: #cfd3dc;
+	--xm-text-color-secondary: #a3a6ad;
+	--xm-text-color-placeholder: #8d9095;
+
+	/* 中性色：背景 */
+	--xm-bg-color: #141414;
+	--xm-bg-color-overlay: #1e1e1e;
+
+	/* 中性色：边框 */
+	--xm-border-color: #303030;
+	--xm-border-color-light: #262626;
+
+	/* 禁用色 */
+	--xm-disabled-color: #616161;
+	--xm-disabled-bg-color: #1e1e1e;
+}
+
+/* ========== 基础样式 ========== */
+.xm-dev__root {
+	box-sizing: border-box;
+	font-family: inherit;
+}
+
+/* ========== 控件样式 ========== */
+.xm-dev__root .xm-button {
+	padding: 8px 16px;
+	border: none;
+	border-radius: 4px;
+	background-color: var(--xm-primary-color);
+	color: #fff;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+}
+.xm-dev__root .xm-button:hover {
+	background-color: var(--xm-primary-light-1);
+}
+.xm-dev__root .xm-input {
+	padding: 8px 12px;
+	border: 1px solid var(--xm-border-color);
+	border-radius: 4px;
+	background-color: var(--xm-bg-color);
+	color: var(--xm-text-color-primary);
+	outline: none;
+}
+.xm-dev__root .xm-input:focus {
+	border-color: var(--xm-primary-color);
+}

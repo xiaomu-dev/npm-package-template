@@ -1,0 +1,48 @@
+{
+	"name": "xm-dev",
+	"version": "1.0.0",
+	"description": "",
+	"type": "module",
+	"main": "dist/xm-dev.umd.js",
+	"module": "dist/xm-dev.es.js",
+	"browser": "dist/xm-dev.umd.js",
+	"exports": {
+		".": {
+			"import": "./dist/xm-dev.es.js",
+			"require": "./dist/xm-dev.umd.js"
+		},
+		"./dist/*": "./dist/*",
+		"./package.json": "./package.json"
+	},
+	"files": [
+		"dist",
+		"src"
+	],
+	"keywords": [
+		"vue3",
+		"xm-dev"
+	],
+	"author": "Xiaomu",
+	"license": "MIT",
+	"peerDependencies": {
+		"vue": "^3.0.0"
+	},
+	"devDependencies": {
+		"@vitejs/plugin-vue": "^6.0.2",
+		"vite": "^7.2.4",
+		"vue": "^3.5.25"
+	},
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/您的用户名/xm-dev.git"
+	},
+	"homepage": "https://github.com/您的用户名/xm-dev#readme",
+	"bugs": {
+		"url": "https://github.com/您的用户名/xm-dev/issues"
+	}
+}
